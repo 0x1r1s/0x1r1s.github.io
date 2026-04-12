@@ -22,7 +22,7 @@ title: 0x1r1s
 repository: pages-themes/hacker
 email: antoine.breton@telecom-paris.fr
 description: >- # this means to ignore newlines until "baseurl:"
-  Cybersecurity Engineer & Researcher | Pentester | OSCP | CRTP | Stanford Visiting Researcher
+  Antoine Breton — Cybersecurity Engineer & Researcher | Pentester | OSCP | CRTP | Télécom Paris | TUM | Stanford Visiting Researcher
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  0x1r1s
