@@ -1,0 +1,13 @@
+---
+layout: page
+title: Projects
+lead: Security research, tooling and things I've built.
+---
+{% assign projects = site.projects | sort: "order" %}
+{% if projects.size > 0 %}
+<div class="cards">
+  {% for p in projects %}{% include project-card.html p=p %}{% endfor %}
+</div>
+{% else %}
+<p class="empty">Projects coming soon.</p>
+{% endif %}

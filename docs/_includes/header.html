@@ -1,0 +1,11 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="prompt">~/</span>{{ site.handle }}</a>
+    <nav class="nav">
+      {% assign path = page.url %}
+      <a href="{{ '/' | relative_url }}" {% if path == '/' %}aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/projects/' | relative_url }}" {% if path contains '/projects/' %}aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ '/blog/' | relative_url }}" {% if path contains '/blog/' %}aria-current="page"{% endif %}>Blog</a>
+    </nav>
+  </div>
+</header>

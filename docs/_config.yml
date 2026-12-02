@@ -1,54 +1,59 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
 # Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
+title: Antoine Breton
+handle: 0x1r1s
+tagline: Offensive Security Engineer
+description: >-
+  Antoine Breton (0x1r1s), Offensive Security Engineer. Penetration testing, red teaming,
+  mobile reverse engineering and systems security research (ARM TrustZone, remote attestation).
+url: "https://0x1r1s.github.io"
+baseurl: ""
+lang: en
 
-title: 0x1r1s
-repository: pages-themes/hacker
-email: antoine.breton@telecom-paris.fr
-description: >- # this means to ignore newlines until "baseurl:"
-  Antoine Breton — Cybersecurity Engineer & Researcher | Pentester | OSCP | CRTP | Télécom Paris | TUM | Stanford Visiting Researcher
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-github_username:  0x1r1s
+author:
+  name: Antoine Breton
+  email: antoine.breton@telecom-paris.fr
 
-# Build settings
-#theme: jekyll-theme-hacker
-remote_theme: pages-themes/hacker@v0.2.0
+# Social links shown in the header/footer
+social:
+  github: 0x1r1s
+  linkedin: antoine-breton-665a13220
+  medium: "@0x1r1s"
+  rootme: 0x1r1s
+
+# Content
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+permalink: /blog/:year/:month/:title/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+  - scope: { path: "" }
+    values: { layout: page }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+
 plugins:
   - jekyll-feed
-  - jekyll-remote-theme
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - .bundle/

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="page">
+  <a class="back" href="{{ '/blog/' | relative_url }}">← All posts</a>
+  <header class="post-header">
+    <h1 class="page-title">{{ page.title }}</h1>
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+      {% assign words = content | number_of_words %}
+      · {{ words | divided_by: 200 | plus: 1 }} min read
+    </p>
+    {% if page.tags.size > 0 %}
+    <ul class="tags">{% for t in page.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% endif %}
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

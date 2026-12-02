@@ -1,0 +1,7 @@
+<ul class="social {{ include.class }}">
+  {% if site.social.github %}<li><a href="https://github.com/{{ site.social.github }}" rel="noopener" aria-label="GitHub">{% include icon.html name="github" %}<span>GitHub</span></a></li>{% endif %}
+  {% if site.social.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.social.linkedin }}" rel="noopener" aria-label="LinkedIn">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>{% endif %}
+  {% if site.social.medium %}<li><a href="https://medium.com/{{ site.social.medium }}" rel="noopener" aria-label="Medium">{% include icon.html name="medium" %}<span>Medium</span></a></li>{% endif %}
+  {% if site.social.rootme %}<li><a href="https://www.root-me.org/{{ site.social.rootme }}" rel="noopener" aria-label="Root-Me">{% include icon.html name="flag" %}<span>Root-Me</span></a></li>{% endif %}
+  {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}" aria-label="Email">{% include icon.html name="mail" %}<span>Email</span></a></li>{% endif %}
+</ul>

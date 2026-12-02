@@ -1,0 +1,89 @@
+# All CV content on the home page comes from this file.
+
+headline_stats:
+  - { value: "~3 yrs", label: "Offensive security" }
+  - { value: "OSCP", label: "Feb 2024" }
+  - { value: "CRTP", label: "May 2025" }
+  - { value: "9th / 3000", label: "Reply Challenge 2023" }
+
+summary: >-
+  Offensive Security Engineer with nearly 3 years of penetration testing and red team-style
+  assessments across web, API, mobile, network and Active Directory environments. OSCP and CRTP
+  certified, with a systems-security research background in ARM TrustZone and remote attestation.
+
+experience:
+  - org: Stanford University
+    logo: /assets/img/logos/stanford.png
+    role: Visiting Researcher
+    location: Stanford, CA, USA
+    dates: Aug 2026 – Present
+    points:
+      - Building OpenCell Production, a Python modeling platform simulating material flow, machine sizing and cost of battery gigafactories.
+      - Redesigned the core model as a graph-based solver, cutting simulation time from over 600 ms to under 20 ms (30× faster).
+  - org: Act Digital Deutschland
+    logo: /assets/img/logos/act-digital.png
+    role: Offensive Security Engineer
+    location: Munich, Germany
+    dates: Aug 2023 – May 2026
+    points:
+      - Threat modeling and penetration testing of web applications, APIs, Android and iOS apps, and internal/external network infrastructure, from scoping through exploitation and reporting.
+      - Red team-style assessments of Active Directory and corporate environments, mapping lateral-movement and privilege-escalation paths from an adversary's perspective.
+      - Turned attack paths into concrete guidance on which defenses and detection capabilities actually reduce risk.
+      - Reverse engineered mobile apps (JADX, Ghidra, Frida) and chained individual findings into realistic attack paths against unfamiliar systems.
+      - Wrote risk-rated reports for technical and non-technical audiences and worked with client engineering teams and management to prioritize remediation.
+      - Built Python, Bash and PowerShell tooling to automate reconnaissance and security testing.
+
+skills:
+  - group: Offensive Security
+    items: [Penetration testing, Red teaming, Threat modeling, Web & API security, Mobile security (Android, iOS), Network security, Exploitation, Reverse engineering]
+  - group: Identity & Access
+    items: [Active Directory security, Privilege escalation, Lateral movement]
+  - group: Systems Security
+    items: [ARM TrustZone, Trusted execution environments, Secure boot, Remote attestation]
+  - group: Programming
+    items: [Python, JavaScript / Node.js, Bash, PowerShell, C++]
+  - group: Tools
+    items: [Burp Suite, Nmap, Metasploit, Cobalt Strike, Wireshark, JADX, Ghidra, Frida, GDB]
+  - group: Platforms & Networking
+    items: [Linux, Docker, Git, TCP/IP, DNS, Packet analysis]
+  - group: AI Tooling
+    items: [Claude Code, Codex, Artex, Agentic workflows for security testing]
+
+certifications:
+  - name: Certified Red Team Professional (CRTP)
+    issuer: Altered Security
+    logo: /assets/img/logos/altered-security.png
+    date: May 2025
+  - name: Offensive Security Certified Professional (OSCP)
+    issuer: OffSec
+    logo: /assets/img/logos/offsec.png
+    date: Feb 2024
+
+ctf:
+  - { event: M*CTF 2024, rank: "7th / 104" }
+  - { event: snakeCTF 2024, rank: "11th / 345" }
+  - { event: Reply Challenge 2023, rank: "9th / 3000" }
+  - { event: Oteria Cyber Cup 2022, rank: "4th / 20" }
+
+education:
+  - school: Technical University of Munich
+    logo: /assets/img/logos/tum.svg
+    degree: M.Sc. Informatics, Algorithms, Networks and Cybersecurity
+    location: Munich, Germany
+    dates: Oct 2024 – Feb 2027
+  - school: Télécom Paris
+    logo: /assets/img/logos/telecom-paris.png
+    degree: Master of Engineering, Cybersecurity, Mobile Networks and IoT
+    note: "GPA 3.85 / 4.00"
+    location: Paris, France
+    dates: Sep 2021 – Jul 2023
+  - school: Lycée La Martinière Monplaisir
+    monogram: LM
+    degree: Classes Préparatoires, intensive mathematics and physics
+    note: "GPA 4.00 / 4.00"
+    location: Lyon, France
+    dates: Oct 2018 – Mar 2021
+
+languages: "French (native), English (bilingual), Italian (intermediate), German (intermediate), Russian (basic)"
+volunteering: "Croix-Rouge française, street outreach (2025 – 2026) · Secours Catholique, volunteer tutor (2016 – 2018)"
+interests: "Martial arts (judo, jiu-jitsu, MMA), climbing, scouting, chess"

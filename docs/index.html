@@ -1,0 +1,145 @@
+---
+layout: default
+title: Antoine Breton · Offensive Security Engineer
+---
+{% assign cv = site.data.cv %}
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="status"><span class="pulse"></span>Visiting Researcher at Stanford University</p>
+      <h1>{{ site.author.name }}</h1>
+      <p class="role"><span class="grad">{{ site.tagline }}</span></p>
+      <p class="summary">{{ cv.summary }}</p>
+      {% include social.html class="pills" %}
+    </div>
+    <div class="avatar-wrap">
+      <img class="avatar" src="{{ '/assets/img/avatar.jpg' | relative_url }}" alt="0x1r1s avatar" width="200" height="200">
+    </div>
+  </div>
+
+  <div class="terminal" aria-hidden="true">
+    <div class="term-bar"><i></i><i></i><i></i><span>{{ site.handle }}@stanford:~</span></div>
+    <pre><span class="c-acc">$</span> whoami
+{{ site.handle }} <span class="c-dim">// {{ site.author.name }}</span>
+<span class="c-acc">$</span> cat focus.txt
+pentesting · red teaming · mobile RE · TrustZone / TEE<span class="cursor"></span></pre>
+  </div>
+
+  <dl class="stats">
+    {% for s in cv.headline_stats %}
+    <div><dt>{{ s.value }}</dt><dd>{{ s.label }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+{% assign featured = site.projects | where: "featured", true | sort: "order" %}
+{% if featured.size > 0 %}
+<section class="section">
+  <div class="section-head">
+    {% include section-title.html icon="folder" text="Selected projects" %}
+    <a class="more" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow" %}</a>
+  </div>
+  <div class="cards">
+    {% for p in featured %}{% include project-card.html p=p %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if site.posts.size > 0 %}
+<section class="section">
+  <div class="section-head">
+    {% include section-title.html icon="pen" text="Latest writing" %}
+    <a class="more" href="{{ '/blog/' | relative_url }}">All posts {% include icon.html name="arrow" %}</a>
+  </div>
+  {% assign recent = site.posts | slice: 0, 3 %}
+  {% include post-list.html posts=recent %}
+</section>
+{% endif %}
+
+<section class="section">
+  {% include section-title.html icon="briefcase" text="Experience" %}
+  <ol class="timeline">
+    {% for job in cv.experience %}
+    <li class="entry">
+      {% include logo.html src=job.logo monogram=job.monogram %}
+      <div class="entry-body">
+        <div class="row">
+          <div>
+            <h3>{{ job.role }}</h3>
+            <p class="org">{{ job.org }} <span class="dim">· {{ job.location }}</span></p>
+          </div>
+          <span class="date">{{ job.dates }}</span>
+        </div>
+        <ul class="points">{% for pt in job.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section">
+  {% include section-title.html icon="code" text="Skills" %}
+  <div class="skill-grid">
+    {% for s in cv.skills %}
+    <div class="skill-card">
+      <h3>{{ s.group }}</h3>
+      <ul class="tags">{% for i in s.items %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section two-col">
+  <div>
+    {% include section-title.html icon="award" text="Certifications" %}
+    <ul class="plain">
+      {% for c in cv.certifications %}
+      <li class="entry compact">
+        {% include logo.html src=c.logo %}
+        <div class="entry-body">
+          <strong>{{ c.name }}</strong>
+          <div class="dim small">{{ c.issuer }} · {{ c.date }}</div>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div>
+    {% include section-title.html icon="trophy" text="CTF results" %}
+    <ul class="ranks">
+      {% for c in cv.ctf %}
+      <li><span>{{ c.event }}</span><span class="rank">{{ c.rank }}</span></li>
+      {% endfor %}
+    </ul>
+    <p class="dim small">Also active on Root-Me and HackTheBox.</p>
+  </div>
+</section>
+
+<section class="section">
+  {% include section-title.html icon="cap" text="Education" %}
+  <ul class="plain">
+    {% for e in cv.education %}
+    <li class="entry">
+      {% include logo.html src=e.logo monogram=e.monogram %}
+      <div class="entry-body">
+        <div class="row">
+          <div>
+            <h3>{{ e.school }}</h3>
+            <p class="org">{{ e.degree }}{% if e.note %} <span class="dim">· {{ e.note }}</span>{% endif %}</p>
+          </div>
+          <span class="date">{{ e.dates }}</span>
+        </div>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  {% include section-title.html icon="heart" text="Beyond work" %}
+  <dl class="facts">
+    <dt>Languages</dt><dd>{{ cv.languages }}</dd>
+    <dt>Volunteering</dt><dd>{{ cv.volunteering }}</dd>
+    <dt>Interests</dt><dd>{{ cv.interests }}</dd>
+  </dl>
+</section>
