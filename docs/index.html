@@ -71,6 +71,7 @@ pentesting · red teaming · mobile RE · TrustZone / TEE<span class="cursor"></
           <span class="date">{{ job.dates }}</span>
         </div>
         <ul class="points">{% for pt in job.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+        {% if job.link %}<a class="ext-link" href="{{ job.link }}" rel="noopener">{{ job.link_text | default: "Learn more" }} {% include icon.html name="external" %}</a>{% endif %}
       </div>
     </li>
     {% endfor %}
@@ -97,8 +98,8 @@ pentesting · red teaming · mobile RE · TrustZone / TEE<span class="cursor"></
       <li class="entry compact">
         {% include logo.html src=c.logo %}
         <div class="entry-body">
-          <strong>{{ c.name }}</strong>
-          <div class="dim small">{{ c.issuer }} · {{ c.date }}</div>
+          {% if c.url %}<a class="cert-link" href="{{ c.url }}" rel="noopener"><strong>{{ c.name }}</strong></a>{% else %}<strong>{{ c.name }}</strong>{% endif %}
+          <div class="dim small">{{ c.issuer }} · {{ c.date }}{% if c.url %} · <a href="{{ c.url }}" rel="noopener">Verify {% include icon.html name="external" %}</a>{% endif %}</div>
         </div>
       </li>
       {% endfor %}

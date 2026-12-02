@@ -134,7 +134,7 @@ h1, h2, h3 { line-height: 1.25; margin: 0; font-weight: 600; letter-spacing: -0.
 .facts dd { margin: 0; color: var(--muted); }
 
 /* Cards */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
 .card {
   display: flex; flex-direction: column; gap: 10px; padding: 18px;
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
@@ -349,3 +349,10 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* External links */
+.ext-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 0.9rem; }
+.ext-link .icon, .entry-body .small a .icon { width: 13px; height: 13px; }
+.entry-body .small a { display: inline-flex; align-items: center; gap: 4px; }
+.cert-link { color: var(--text); }
+.cert-link:hover { color: var(--accent); text-decoration: none; }

@@ -17,8 +17,10 @@ experience:
     role: Visiting Researcher
     location: Stanford, CA, USA
     dates: Aug 2026 – Present
+    link: https://dash.steerproject.org/steer-portal/projects/49fff311-a464-4dbf-b352-9e6fe60a7ab4
+    link_text: OpenCell Production on STEER
     points:
-      - Building OpenCell Production, a Python modeling platform simulating material flow, machine sizing and cost of battery gigafactories.
+      - Building OpenCell Production, a Python modeling platform simulating material flow, machine sizing and cost of battery gigafactories, within the STEER Energy Systems program.
       - Redesigned the core model as a graph-based solver, cutting simulation time from over 600 ms to under 20 ms (30× faster).
   - org: Act Digital Deutschland
     logo: /assets/img/logos/act-digital.png
@@ -52,10 +54,12 @@ skills:
 certifications:
   - name: Certified Red Team Professional (CRTP)
     issuer: Altered Security
+    url: https://www.credential.net/6905137d-0337-457b-97bc-32af158aca38
     logo: /assets/img/logos/altered-security.png
     date: May 2025
   - name: Offensive Security Certified Professional (OSCP)
     issuer: OffSec
+    url: https://www.credential.net/e53a204e-12ba-4ab0-b2d0-99296a343503
     logo: /assets/img/logos/offsec.png
     date: Feb 2024
 
@@ -66,6 +70,11 @@ ctf:
   - { event: Oteria Cyber Cup 2022, rank: "4th / 20" }
 
 education:
+  - school: Stanford University
+    logo: /assets/img/logos/stanford.png
+    degree: Visiting Researcher, STEER Energy Systems
+    location: Stanford, CA, USA
+    dates: Aug 2026 – Present
   - school: Technical University of Munich
     logo: /assets/img/logos/tum.svg
     degree: M.Sc. Informatics, Algorithms, Networks and Cybersecurity
