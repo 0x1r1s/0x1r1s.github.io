@@ -3,7 +3,7 @@ title: OpenCell Production
 summary: Factory-level techno-economic model of battery cell manufacturing, from cell design to material flow, machine count and cost per process step.
 period: 2026 – Present
 tags: [Python, Simulation, Graph solver, Energy systems]
-link: https://dash.steerproject.org/steer-portal/projects/49fff311-a464-4dbf-b352-9e6fe60a7ab4
+link: https://dash.steerproject.org/opencell-production-alpha
 icon: code
 featured: true
 order: 3

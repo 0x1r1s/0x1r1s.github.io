@@ -6,7 +6,8 @@ lead: Writeups, research notes and offensive security tradecraft.
 {% if site.posts.size > 0 %}
   {% include post-list.html posts=site.posts %}
 {% else %}
-<p class="empty">First posts are on the way. In the meantime, older writeups are on
+<p class="empty">No posts published here yet. Read my articles on
   <a href="https://medium.com/{{ site.social.medium }}" rel="noopener">Medium</a>.</p>
 {% endif %}
+<p>More articles and writeups: <a href="https://medium.com/{{ site.social.medium }}" rel="noopener">Medium — {{ site.social.medium }}</a>.</p>
 <p class="dim small">Subscribe via <a href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
