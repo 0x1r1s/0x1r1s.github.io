@@ -6,14 +6,6 @@
     “Hello, world” application in TrustZone. Each step shows which commands to run
     on the host computer and which to run on the USB Armory.
 
-- title: How the Bonjour RATP App Sends Data to Facebook Before You Give Consent
-  date: "2025-12-09"
-  url: https://medium.com/@0x1r1s/how-the-bonjour-ratp-app-sends-data-to-facebook-before-you-give-consent-755ccfd26a50
-  summary: >-
-    When I opened the Paris transit app for the first time, it contacted Facebook
-    before I reached the consent screen. I break down the captured request and
-    the device and app details it contained.
-
 - title: Bypassing librust.so SSL Pinning on Android
   date: "2024-10-17"
   url: https://medium.com/@0x1r1s/bypassing-librust-so-ssl-pinning-6fcd96362fcc
