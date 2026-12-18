@@ -1,0 +1,23 @@
+- title: How to Run OP-TEE on the USB Armory MK II
+  date: "2026-05-14"
+  url: https://medium.com/@0x1r1s/how-to-run-op-tee-on-the-usb-armory-mk-ii-8976481b69b2
+  summary: >-
+    I walk through flashing Debian, building OP-TEE from source and running a first
+    “Hello, world” application in TrustZone. Each step shows which commands to run
+    on the host computer and which to run on the USB Armory.
+
+- title: How the Bonjour RATP App Sends Data to Facebook Before You Give Consent
+  date: "2025-12-09"
+  url: https://medium.com/@0x1r1s/how-the-bonjour-ratp-app-sends-data-to-facebook-before-you-give-consent-755ccfd26a50
+  summary: >-
+    When I opened the Paris transit app for the first time, it contacted Facebook
+    before I reached the consent screen. I break down the captured request and
+    the device and app details it contained.
+
+- title: Bypassing librust.so SSL Pinning on Android
+  date: "2024-10-17"
+  url: https://medium.com/@0x1r1s/bypassing-librust-so-ssl-pinning-6fcd96362fcc
+  summary: >-
+    Some requests from a Flutter app still failed after I patched the Flutter library.
+    I followed the Android logs to a separate network client in Rust and traced
+    certificate validation to the native librust.so library.

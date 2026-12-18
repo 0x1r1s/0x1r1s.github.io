@@ -1,13 +1,18 @@
 ---
 layout: page
 title: Blog
-lead: Writeups, research notes and offensive security tradecraft.
+lead: Notes on trusted computing, mobile privacy and reverse engineering.
 ---
 {% if site.posts.size > 0 %}
   {% include post-list.html posts=site.posts %}
-{% else %}
-<p class="empty">No posts published here yet. Read my articles on
-  <a href="https://medium.com/{{ site.social.medium }}" rel="noopener">Medium</a>.</p>
+  <p class="dim small">Subscribe via <a href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
 {% endif %}
-<p>More articles and writeups: <a href="https://medium.com/{{ site.social.medium }}" rel="noopener">Medium — {{ site.social.medium }}</a>.</p>
-<p class="dim small">Subscribe via <a href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
+{% for story in site.data.medium %}
+  <article class="medium-story">
+    <time datetime="{{ story.date }}">{{ story.date | date: "%b %-d, %Y" }}</time>
+    <h2><a href="{{ story.url }}">{{ story.title | escape }}</a></h2>
+    <p>{{ story.summary | escape }}</p>
+    <a class="card-cta" href="{{ story.url }}" aria-label="Read {{ story.title | escape }} on Medium">Read on Medium {% include icon.html name="external" %}</a>
+  </article>
+{% endfor %}
+<a class="small" href="https://medium.com/feed/{{ site.social.medium }}">Subscribe to my Medium RSS feed</a>
